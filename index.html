@@ -7,19 +7,16 @@
 <title>Happy New Year 2027 ❤️</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Itim&family=Mali:wght@400;500;600&display=swap');
+
 
 *{box-sizing:border-box}
 
 body{
  margin:0;
- color:#804d65;
- font-family:'Mali',sans-serif;
+ color:#563342;
+ font-family:Tahoma,"Noto Sans Thai",sans-serif;
  text-align:center;
- background:
- radial-gradient(circle at 20% 20%,#fff1f7,transparent 40%),
- radial-gradient(circle at 80% 70%,#fbd6e8,transparent 40%),
- linear-gradient(135deg,#fff0f6,#f9d8e9,#fff4f8);
+ background:linear-gradient(180deg,#fff8fb 0%,#fceaf2 100%);
  overflow-x:hidden;
  min-height:100vh;
 }
@@ -43,26 +40,26 @@ section,footer{
 section{
  max-width:650px;
  margin:auto;
- padding:50px 20px;
+ padding:34px 18px;
 }
 
 h1{
  font-family:'Itim',cursive;
  font-size:clamp(42px,10vw,70px);
- color:#d66b9b;
- text-shadow:2px 3px 10px #fff;
+ color:#b74778;
+ text-shadow:none;
  margin:15px 0;
 }
 
 h2{
  font-family:'Itim',cursive;
- color:#d66b9b;
+ color:#b74778;
  font-size:28px;
 }
 
 p{
- line-height:2;
- font-size:16px;
+ line-height:1.85;
+ font-size:17px;
 }
 
 .gold{color:#c17a99}
@@ -71,11 +68,11 @@ button,.upload{
  display:inline-block;
  border:1px solid #fff;
  background:linear-gradient(135deg,#f5a9c9,#ffd6e7);
- color:#8b4768;
+ color:#633449;
  padding:13px 24px;
  border-radius:35px;
  font-family:inherit;
- font-size:15px;
+ font-size:16px;
  font-weight:600;
  box-shadow:0 5px 18px #d987ae55;
  cursor:pointer;
@@ -93,13 +90,13 @@ input[type=file]{display:none}
 .hidden{display:none!important}
 
 .card{
- background:#ffffffb8;
+ background:#ffffff;
  border:1px solid #fff;
  border-radius:25px;
  padding:25px 18px;
  margin:25px 0;
- box-shadow:0 8px 30px #d88eae25;
- backdrop-filter:blur(8px);
+ box-shadow:0 4px 16px #9b536b18;
+ 
 }
 
 .photo-frame{
@@ -111,7 +108,7 @@ input[type=file]{display:none}
  border-radius:130px 130px 30px 30px;
  background:#f5b6d0;
  box-shadow:0 0 30px #e99abb88;
- animation:glow 3s infinite alternate;
+ 
  overflow:hidden;
 }
 
@@ -128,7 +125,7 @@ input[type=file]{display:none}
 
 .heart{
  font-size:35px;
- animation:heartbeat 1s infinite alternate;
+ 
 }
 
 @keyframes heartbeat{
@@ -157,16 +154,16 @@ input[type=file]{display:none}
 }
 
 #countdown{
- color:#d66b9b;
+ color:#b74778;
  font-size:22px;
  font-weight:600;
- line-height:2;
+ line-height:1.85;
 }
 
 .envelope{
  font-size:90px;
  cursor:pointer;
- animation:bounce 2s infinite;
+ 
 }
 
 @keyframes bounce{
@@ -178,9 +175,9 @@ input[type=file]{display:none}
  border:2px dashed #e9a9bf;
  padding:25px;
  border-radius:15px;
- color:#975c70;
+ color:#593746;
  line-height:2.1;
- animation:appear 1s;
+ 
 }
 
 @keyframes appear{
@@ -237,8 +234,8 @@ textarea{
 
 footer{
  padding:35px;
- font-size:13px;
- color:#bc7997;
+ font-size:14px;
+ color:#855064;
 }
 
 
@@ -263,7 +260,7 @@ section {
   max-width: 430px;
   min-height: 100svh;
   margin: auto;
-  padding: 35px 18px;
+  padding: 28px 16px;
 }
 
 /* รูปภาพมือถือ */
@@ -330,6 +327,29 @@ button, .upload {
 }
 
 
+
+/* Performance + readability improvements */
+.card{border:1px solid #f1d6e2}
+p{color:#563342}
+h2{color:#a83f70;line-height:1.45}
+button,.upload{box-shadow:0 2px 8px #9b536b22}
+button:active,.upload:active{transform:scale(.98)}
+.photo-frame{box-shadow:0 3px 12px #9b536b22}
+.polaroid{transform:none}
+.polaroid img{border-radius:3px}
+#letter{color:#593746;background:#fffafc}
+#countdown{color:#a83f70;font-size:clamp(19px,5vw,22px)}
+@media (max-width:430px){
+ section{padding:24px 15px}
+ .card{padding:21px 15px;margin:18px 0;border-radius:20px}
+ p{font-size:16px;line-height:1.8}
+ h1{font-size:clamp(36px,10vw,48px)}
+ .photo-frame{margin:20px auto}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
 </style>
 </head>
 
@@ -356,13 +376,13 @@ button, .upload {
 </p>
 
 <div id="gift" onclick="openGift()"
-style="font-size:110px;cursor:pointer;animation:bounce 1.5s infinite">
+style="font-size:110px;cursor:pointer;">
 🎁
 </div>
 
 <button onclick="openGift()">💗เปิดของขวัญอีเหยิน💗</button>
 
-<p style="font-size:13px">แตะกล่องของขวัญเพื่อเริ่มต้นความสุข</p>
+<p style="font-size:14px">แตะกล่องของขวัญเพื่อเริ่มต้นความสุข</p>
 
 </section>
 
@@ -383,7 +403,7 @@ style="font-size:110px;cursor:pointer;animation:bounce 1.5s infinite">
 <div class="heart">💕</div>
 
 <div class="photo-frame">
-<img id="mainPhoto"
+<img fetchpriority="high" decoding="async" id="mainPhoto"
 src="1.jpg"
 alt="คนพิเศษของผม">
 </div>
@@ -559,7 +579,7 @@ alt="คนพิเศษของผม">
 
 <div style="font-size:60px">💑</div>
 
-<h1>❤️ รักอิ่มนะ ❤️</h1>
+<h1>❤️รักอิ่มนะ❤️</h1>
 
 <p>
 ไม่ว่าปีนี้จะมีเรื่องราวอะไรเกิดขึ้น<br>
@@ -592,12 +612,6 @@ HAPPY NEW YEAR 2027
 </footer>
 
 
-<!-- Music control -->
-<div class="music-box">
-<button onclick="toggleMusic()" id="musicButton2">
-🎵 เล่นเพลง
-</button>
-</div>
 
 
 <script>
@@ -614,25 +628,31 @@ function openGift(){
 //
 const music = document.getElementById('music');
 const musicButton = document.getElementById('musicButton');
+const musicButton2 = document.getElementById('musicButton2');
 const musicStatus = document.getElementById('musicStatus');
+
+function updateMusicButtons(label){
+  if(musicButton) musicButton.textContent=label;
+  if(musicButton2) musicButton2.textContent=label;
+}
 
 function toggleMusic() {
   if (music.paused) {
     music.play().then(() => {
-      musicButton.textContent = '⏸ หยุดเพลง';
+      updateMusicButtons('⏸ หยุดเพลง');
       musicStatus.textContent = 'กำลังเล่นเพลงแห่งความรัก 💗';
     }).catch(() => {
       musicStatus.textContent = 'ไม่สามารถเล่นเพลงได้ กรุณาตรวจสอบไฟล์เพลง';
     });
   } else {
     music.pause();
-    musicButton.textContent = '▶ เล่นเพลง';
+    updateMusicButtons('▶ เล่นเพลง');
     musicStatus.textContent = 'หยุดเพลงชั่วคราว 💕';
   }
 }
 
 music.addEventListener('ended', () => {
-  musicButton.textContent = '▶ เล่นเพลง';
+  updateMusicButtons('▶ เล่นเพลง');
   musicStatus.textContent = 'A song for you ❤️';
 });
 
@@ -676,7 +696,7 @@ setTimeout(typeText,1500);
 
 // หัวใจลอย
 function hearts(){
- for(let i=0;i<20;i++){
+ for(let i=0;i<5;i++){
   const el=document.createElement('div');
   el.className='float';
   el.textContent=['💗','💕','🌸','💖','✨','🌷'][Math.floor(Math.random()*6)];
@@ -687,7 +707,7 @@ function hearts(){
   setTimeout(()=>el.remove(),8000);
  }
 }
-setInterval(hearts,5000);
+
 
 
 // Countdown
@@ -720,33 +740,45 @@ const ctx=canvas.getContext('2d');
 let particles=[];
 
 function resize(){
- canvas.width=window.innerWidth;
- canvas.height=window.innerHeight;
+ const scale=Math.min(window.devicePixelRatio||1,1.5);
+ canvas.width=Math.floor(window.innerWidth*scale);
+ canvas.height=Math.floor(window.innerHeight*scale);
+ canvas.style.width=window.innerWidth+'px';
+ canvas.style.height=window.innerHeight+'px';
+ ctx.setTransform(scale,0,0,scale,0,0);
 }
 resize();
 window.addEventListener('resize',resize);
 
 function fireworks(){
- for(let j=0;j<4;j++){
-  const x=Math.random()*canvas.width;
-  const y=Math.random()*canvas.height*.6;
+ for(let j=0;j<2;j++){
+  const x=Math.random()*window.innerWidth;
+  const y=Math.random()*window.innerHeight*.6;
 
-  for(let i=0;i<60;i++){
-   const angle=Math.PI*2*i/60;
+  for(let i=0;i<24;i++){
+   const angle=Math.PI*2*i/24;
    const speed=1.5+Math.random()*4;
 
    particles.push({
     x,y,
     vx:Math.cos(angle)*speed,
     vy:Math.sin(angle)*speed,
-    life:90,
+    life:55,
     color:['#ff8dbb','#ffcee0','#ffffff','#e8a5d0'][j]
    });
   }
  }
 }
 
+let animationRunning=false;
+
 function animate(){
+ if(!particles.length){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  animationRunning=false;
+  return;
+ }
+
  ctx.clearRect(0,0,canvas.width,canvas.height);
 
  particles.forEach(p=>{
@@ -755,21 +787,27 @@ function animate(){
   p.vy+=.025;
   p.life--;
 
-  ctx.globalAlpha=Math.max(0,p.life/90);
+  ctx.globalAlpha=Math.max(0,p.life/55);
   ctx.fillStyle=p.color;
   ctx.beginPath();
-  ctx.arc(p.x,p.y,2.5,0,Math.PI*2);
+  ctx.arc(p.x,p.y,2,0,Math.PI*2);
   ctx.fill();
  });
 
  ctx.globalAlpha=1;
  particles=particles.filter(p=>p.life>0);
-
  requestAnimationFrame(animate);
 }
-animate();
 
-setInterval(fireworks,5000);
+const originalFireworks=fireworks;
+fireworks=function(){
+ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ originalFireworks();
+ if(!animationRunning){
+  animationRunning=true;
+  requestAnimationFrame(animate);
+ }
+};
 
 </script>
 
