@@ -1,0 +1,777 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Itim&family=Mali:wght@400;500;600&display=swap');
+
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ color:#804d65;
+ font-family:'Mali',sans-serif;
+ text-align:center;
+ background:
+ radial-gradient(circle at 20% 20%,#fff1f7,transparent 40%),
+ radial-gradient(circle at 80% 70%,#fbd6e8,transparent 40%),
+ linear-gradient(135deg,#fff0f6,#f9d8e9,#fff4f8);
+ overflow-x:hidden;
+ min-height:100vh;
+}
+
+body:after{
+ content:"";
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ opacity:.18;
+ background-image:radial-gradient(#fff 1px,transparent 1px);
+ background-size:25px 25px;
+ z-index:0;
+}
+
+section,footer{
+ position:relative;
+ z-index:2;
+}
+
+section{
+ max-width:650px;
+ margin:auto;
+ padding:50px 20px;
+}
+
+h1{
+ font-family:'Itim',cursive;
+ font-size:clamp(42px,10vw,70px);
+ color:#d66b9b;
+ text-shadow:2px 3px 10px #fff;
+ margin:15px 0;
+}
+
+h2{
+ font-family:'Itim',cursive;
+ color:#d66b9b;
+ font-size:28px;
+}
+
+p{
+ line-height:2;
+ font-size:16px;
+}
+
+.gold{color:#c17a99}
+
+button,.upload{
+ display:inline-block;
+ border:1px solid #fff;
+ background:linear-gradient(135deg,#f5a9c9,#ffd6e7);
+ color:#8b4768;
+ padding:13px 24px;
+ border-radius:35px;
+ font-family:inherit;
+ font-size:15px;
+ font-weight:600;
+ box-shadow:0 5px 18px #d987ae55;
+ cursor:pointer;
+ margin:7px;
+ transition:.3s;
+}
+
+button:hover,.upload:hover{
+ transform:translateY(-3px);
+ box-shadow:0 8px 25px #d987ae88;
+}
+
+input[type=file]{display:none}
+
+.hidden{display:none!important}
+
+.card{
+ background:#ffffffb8;
+ border:1px solid #fff;
+ border-radius:25px;
+ padding:25px 18px;
+ margin:25px 0;
+ box-shadow:0 8px 30px #d88eae25;
+ backdrop-filter:blur(8px);
+}
+
+.photo-frame{
+ width:245px;
+ height:290px;
+ margin:25px auto;
+ padding:7px;
+ border:4px solid #fff;
+ border-radius:130px 130px 30px 30px;
+ background:#f5b6d0;
+ box-shadow:0 0 30px #e99abb88;
+ animation:glow 3s infinite alternate;
+ overflow:hidden;
+}
+
+.photo-frame img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ border-radius:120px 120px 23px 23px;
+}
+
+@keyframes glow{
+ to{box-shadow:0 0 40px #ec8db8}
+}
+
+.heart{
+ font-size:35px;
+ animation:heartbeat 1s infinite alternate;
+}
+
+@keyframes heartbeat{
+ to{transform:scale(1.2)}
+}
+
+#gallery{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:15px;
+ margin-top:20px;
+}
+
+.polaroid{
+ background:white;
+ padding:8px 8px 22px;
+ border-radius:5px;
+ box-shadow:0 5px 15px #a96e8955;
+ transform:rotate(var(--angle));
+}
+
+.polaroid img{
+ width:100%;
+ height:170px;
+ object-fit:cover;
+}
+
+#countdown{
+ color:#d66b9b;
+ font-size:22px;
+ font-weight:600;
+ line-height:2;
+}
+
+.envelope{
+ font-size:90px;
+ cursor:pointer;
+ animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+ 50%{transform:translateY(-12px)}
+}
+
+#letter{
+ background:#fff5e9;
+ border:2px dashed #e9a9bf;
+ padding:25px;
+ border-radius:15px;
+ color:#975c70;
+ line-height:2.1;
+ animation:appear 1s;
+}
+
+@keyframes appear{
+ from{opacity:0;transform:scale(.8)}
+ to{opacity:1;transform:scale(1)}
+}
+
+.float{
+ position:fixed;
+ bottom:-50px;
+ pointer-events:none;
+ z-index:5;
+ animation:rise 6s linear forwards;
+}
+
+@keyframes rise{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+#fireworks{
+ position:fixed;
+ inset:0;
+ z-index:6;
+ pointer-events:none;
+}
+
+.music-box{
+ position:fixed;
+ bottom:15px;
+ right:15px;
+ z-index:20;
+ background:#fff;
+ border:1px solid #f4c4d9;
+ padding:10px;
+ border-radius:30px;
+ box-shadow:0 4px 15px #c47a9b55;
+}
+
+.music-box button{
+ margin:0;
+ padding:9px 15px;
+}
+
+textarea{
+ width:100%;
+ min-height:80px;
+ border:1px solid #edb8cd;
+ border-radius:15px;
+ padding:12px;
+ font-family:inherit;
+ color:#804d65;
+ background:#fff9fc;
+}
+
+footer{
+ padding:35px;
+ font-size:13px;
+ color:#bc7997;
+}
+
+
+
+/* MOBILE FIRST - PORTRAIT */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+section {
+  width: 100%;
+  max-width: 430px;
+  min-height: 100svh;
+  margin: auto;
+  padding: 35px 18px;
+}
+
+/* รูปภาพมือถือ */
+.photo-frame {
+  width: min(72vw, 245px);
+  height: min(85vw, 290px);
+}
+
+/* รูปความทรงจำ */
+#gallery {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.polaroid img {
+  height: 140px;
+}
+
+/* ตัวอักษร */
+h1 {
+  font-size: clamp(38px, 11vw, 55px);
+}
+
+h2 {
+  font-size: 25px;
+}
+
+p {
+  font-size: 15px;
+}
+
+/* ปุ่ม */
+button, .upload {
+  max-width: 100%;
+  padding: 12px 18px;
+}
+
+/* เพลง */
+.music-box {
+  bottom: 12px;
+  right: 10px;
+}
+
+/* มือถือจอเล็ก */
+@media (max-width: 360px) {
+  section {
+    padding: 28px 12px;
+  }
+
+  #gallery {
+    gap: 8px;
+  }
+
+  .polaroid img {
+    height: 115px;
+  }
+}
+
+/* คอมพิวเตอร์ */
+@media (min-width: 700px) {
+  section {
+    max-width: 430px;
+    box-shadow: 0 0 50px #d88eae25;
+  }
+}
+
+
+</style>
+</head>
+
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<!-- หน้าเปิดของขวัญ -->
+<section id="welcome">
+
+<div style="font-size:35px">🌸 💗 🌸</div>
+
+<p class="gold">A SPECIAL SURPRISE FOR YOU</p>
+
+<h1>Happy New Year Kanyarat </h1>
+
+<div style="font-size:75px;color:#d66b9b">
+2027
+</div>
+
+<p>
+ปีใหม่นี้...มีของขวัญชิ้นพิเศษ<br>
+ที่อยากมอบให้คนพิเศษที่สุดของเขา<br>
+</p>
+
+<div id="gift" onclick="openGift()"
+style="font-size:110px;cursor:pointer;animation:bounce 1.5s infinite">
+🎁
+</div>
+
+<button onclick="openGift()">💗เปิดของขวัญอีเหยิน💗</button>
+
+<p style="font-size:13px">แตะกล่องของขวัญเพื่อเริ่มต้นความสุข</p>
+
+</section>
+
+
+<!-- เว็บไซต์หลัก -->
+<section id="main" class="hidden">
+
+<div style="font-size:30px">🌷 🌸 🌷</div>
+
+<p class="gold">TO MY MOST SPECIAL PERSON</p>
+
+<h1>Happy New Year Kanyarat </h1>
+
+<div style="font-size:65px;color:#d66b9b">
+2027
+</div>
+
+<div class="heart">💕</div>
+
+<div class="photo-frame">
+<img id="mainPhoto"
+src="1.jpg"
+alt="คนพิเศษของผม">
+</div>
+
+
+<p>❤️ แม่ทรภา ❤️</p>
+
+
+<!-- ข้อความหลัก -->
+<div class="card">
+<h2>🌸 สวัสดีปีใหม่ 2027 🌸</h2>
+
+<p>
+ขอให้ปีใหม่นี้เป็นปีที่เต็มไปด้วยรอยยิ้ม<br>
+ขอให้ทุกวันมีแต่ความสุข<br>
+ขอให้ความฝันทุกอย่างค่อย ๆ กลายเป็นจริง<br>
+และขอให้มีเรื่องราวดี ๆ เข้ามาในชีวิตเสมอ
+</p>
+
+<div class="heart">💗</div>
+
+<p class="gold">
+ขอบคุณที่เข้ามาเป็นส่วนหนึ่ง<br>
+ของเรื่องราวดี ๆ ในชีวิตของเขานะ<br>
+อีเหยินรักแม่ทรภามากที่สุดเลย 💕<br>
+</p>
+</div>
+
+
+<!-- เพลง -->
+
+<div class="card">
+  <h2>🎵 เพลงของเรา</h2>
+  <p>เพลงนี้อยากมอบให้แม่คนเดียว 💗</p>
+
+  <button id="musicButton" onclick="toggleMusic()">
+    ▶ เล่นเพลง
+  </button>
+
+  <audio id="music" loop>
+    <source src="เพลงรัก.mp3" type="audio/mpeg">
+  </audio>
+
+  <p id="musicStatus">A song for you ❤️</p>
+</div>
+
+</div>
+
+
+<!-- ความทรงจำ -->
+
+<div class="card memories">
+  <h2>📸 ความทรงจำของเรา</h2>
+
+  <p>
+    ทุกภาพมีเรื่องราว<br>
+    ทุกเรื่องราวมีความหมาย<br>
+    และทุกความทรงจำมันอยู่ในนั้น 💗<br>
+    จะร้องอะ เหยิน ขอโทษที่ทำให้ชีวิตอยากขึ้นนะครับ<br>
+    และจงยากต่อไป 555
+  </p>
+
+  <div id="gallery">
+    <div class="polaroid">
+      <img src="2.jpg" alt="ความทรงจำที่ 1">
+      <div>Our First Memory ❤️</div>
+    </div>
+
+    <div class="polaroid">
+      <img src="3.jpg" alt="ความทรงจำที่ 2">
+      <div>Beautiful Moments 🌸</div>
+    </div>
+
+    <div class="polaroid">
+      <img src="4.jpg" alt="ความทรงจำที่ 3">
+      <div>Forever Together 💕</div>
+    </div>
+
+    <div class="polaroid">
+      <img src="5.jpg" alt="ความทรงจำที่ 4">
+      <div>Forever Together 💕</div>
+    </div>
+  </div>
+</div>
+
+
+
+  </div>
+</div>
+
+
+
+<!-- Countdown -->
+<div class="card">
+<h2>⏳ นับถอยหลังสู่ปีใหม่</h2>
+
+<div id="countdown">กำลังโหลด...</div>
+
+<p>อีกไม่นานเราจะได้เริ่มต้นปีใหม่ไปด้วยกัน 🎆</p>
+</div>
+
+
+<!-- จดหมาย -->
+<div class="card">
+
+<h2>💌 จดหมายจากหัวใจ</h2>
+
+<div class="envelope" onclick="openLetter()">💌</div>
+
+<p>แตะซองจดหมายเพื่อเปิดอ่านข้อความ</p>
+
+<div id="letter" class="hidden">
+
+<h2>ถึงคนพิเศษของผม ❤️</h2>
+
+<p>
+ขอบคุณที่เข้ามาในชีวิตของผม<br>
+ขอบคุณทุกความรู้สึกดี ๆ<br>
+ขอบคุณทุกครั้งที่ทำให้ผมยิ้ม<br>
+และขอบคุณที่ทำให้วันธรรมดา<br>
+กลายเป็นวันที่มีความหมาย
+</p>
+
+<p>
+ผมอาจไม่ใช่คนที่สมบูรณ์แบบ<br>
+แต่ผมอยากเป็นคนที่คอยเรียนรู้<br>
+เติบโต และจับมือเดินไปข้าง ๆ คุณ
+</p>
+
+<p>
+ปี 2027 นี้<br>
+ไม่ขออะไรมากมายเลย<br>
+แค่ขอให้เรายังมีกันและกัน<br>
+มีรอยยิ้มให้กัน และมีความสุขด้วยกัน
+</p>
+
+<h2>💗รักนะครับเหยิน💗</h2>
+
+</div>
+</div>
+
+
+<!-- อธิษฐาน -->
+<div class="card">
+
+<h2>✨คำอธิษฐานของเรา</h2>
+
+<p>
+ลองหลับตา แล้วขอพรสำหรับปี 2027 ด้วยกันนะ
+</p>
+
+<button onclick="makeWish()">
+✨ อธิษฐานไปด้วยกัน
+</button>
+
+<div id="wishResult"></div>
+
+</div>
+
+
+<!-- ข้อความพิมพ์ -->
+<div class="card">
+
+<h2>💗 สิ่งที่อยากบอกแม่ 💗</h2>
+
+<p id="typing" style="min-height:100px"></p>
+
+<button onclick="showFinal()">
+อ่านข้อความสุดท้าย ❤️
+</button>
+
+<div id="finalLove" class="hidden">
+
+<div style="font-size:60px">💑</div>
+
+<h1>❤️ รักอิ่มนะ ❤️</h1>
+
+<p>
+ไม่ว่าปีนี้จะมีเรื่องราวอะไรเกิดขึ้น<br>
+ก็หวังว่าเราจะยังยิ้มให้กัน<br>
+คอยดูแลกัน และเดินไปด้วยกัน
+</p>
+
+<h2>ขอให้ปี 2027 เป็นปีของเรานะ 🌷</h2>
+
+<div style="font-size:45px">💕 💖 💕</div>
+
+</div>
+
+</div>
+
+
+<div style="font-size:30px">🌸 💗 🌸</div>
+
+<p class="gold">
+สร้างขึ้นด้วยความรัก<br>
+สำหรับคนพิเศษเพียงคนเดียว
+</p>
+
+</section>
+
+
+<footer>
+MADE WITH Tammarat Intawong ❤️<br>
+HAPPY NEW YEAR 2027 
+</footer>
+
+
+<!-- Music control -->
+<div class="music-box">
+<button onclick="toggleMusic()" id="musicButton2">
+🎵 เล่นเพลง
+</button>
+</div>
+
+
+<script>
+
+// เปิดเว็บไซต์
+function openGift(){
+ document.getElementById('welcome').classList.add('hidden');
+ document.getElementById('main').classList.remove('hidden');
+ hearts();
+ fireworks();
+}
+
+
+//
+const music = document.getElementById('music');
+const musicButton = document.getElementById('musicButton');
+const musicStatus = document.getElementById('musicStatus');
+
+function toggleMusic() {
+  if (music.paused) {
+    music.play().then(() => {
+      musicButton.textContent = '⏸ หยุดเพลง';
+      musicStatus.textContent = 'กำลังเล่นเพลงแห่งความรัก 💗';
+    }).catch(() => {
+      musicStatus.textContent = 'ไม่สามารถเล่นเพลงได้ กรุณาตรวจสอบไฟล์เพลง';
+    });
+  } else {
+    music.pause();
+    musicButton.textContent = '▶ เล่นเพลง';
+    musicStatus.textContent = 'หยุดเพลงชั่วคราว 💕';
+  }
+}
+
+music.addEventListener('ended', () => {
+  musicButton.textContent = '▶ เล่นเพลง';
+  musicStatus.textContent = 'A song for you ❤️';
+});
+
+
+// เปิดจดหมาย
+function openLetter(){
+ document.getElementById('letter').classList.toggle('hidden');
+ hearts();
+}
+
+// อธิษฐาน
+function makeWish(){
+ document.getElementById('wishResult').innerHTML=
+ '<h2>🌟 ขอให้พรนั้นเป็นจริง 🌟</h2>'+
+ '<p>ขอให้เรามีความสุข<br>รักกัน เข้าใจกัน และมีกันตลอดไป 💗</p>';
+ hearts();
+ fireworks();
+}
+
+// ข้อความสุดท้าย
+function showFinal(){
+ document.getElementById('finalLove').classList.remove('hidden');
+ hearts();
+ fireworks();
+}
+
+// พิมพ์ข้อความ
+const message=
+'แม่คือหนึ่งในเรื่องราวที่สวยงามที่สุดในชีวิตของพ่อ ขอบคุณที่ทำให้ทุกวันมีความหมาย และเราจะมีความทรงจำดี ๆ ร่วมกันอีกมากมายในปี 2027 รักแม่อิ่มนะ จุ๊บๆๆ ❤️';
+
+let index=0;
+
+function typeText(){
+ if(index<message.length){
+  document.getElementById('typing').textContent+=message.charAt(index++);
+  setTimeout(typeText,65);
+ }
+}
+setTimeout(typeText,1500);
+
+
+// หัวใจลอย
+function hearts(){
+ for(let i=0;i<20;i++){
+  const el=document.createElement('div');
+  el.className='float';
+  el.textContent=['💗','💕','🌸','💖','✨','🌷'][Math.floor(Math.random()*6)];
+  el.style.left=Math.random()*100+'vw';
+  el.style.fontSize=(18+Math.random()*22)+'px';
+  el.style.animationDuration=(4+Math.random()*4)+'s';
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),8000);
+ }
+}
+setInterval(hearts,5000);
+
+
+// Countdown
+function countdown(){
+ const target=new Date('2027-01-01T00:00:00+07:00').getTime();
+ const diff=target-Date.now();
+ const el=document.getElementById('countdown');
+
+ if(diff<=0){
+  el.innerHTML='🎉 HAPPY NEW YEAR 2027 🎉';
+  return;
+ }
+
+ const d=Math.floor(diff/86400000);
+ const h=Math.floor(diff%86400000/3600000);
+ const m=Math.floor(diff%3600000/60000);
+ const s=Math.floor(diff%60000/1000);
+
+ el.innerHTML=
+ `${d} วัน<br>${h} ชั่วโมง : ${m} นาที : ${s} วินาที`;
+}
+countdown();
+setInterval(countdown,1000);
+
+
+// พลุ
+const canvas=document.getElementById('fireworks');
+const ctx=canvas.getContext('2d');
+
+let particles=[];
+
+function resize(){
+ canvas.width=window.innerWidth;
+ canvas.height=window.innerHeight;
+}
+resize();
+window.addEventListener('resize',resize);
+
+function fireworks(){
+ for(let j=0;j<4;j++){
+  const x=Math.random()*canvas.width;
+  const y=Math.random()*canvas.height*.6;
+
+  for(let i=0;i<60;i++){
+   const angle=Math.PI*2*i/60;
+   const speed=1.5+Math.random()*4;
+
+   particles.push({
+    x,y,
+    vx:Math.cos(angle)*speed,
+    vy:Math.sin(angle)*speed,
+    life:90,
+    color:['#ff8dbb','#ffcee0','#ffffff','#e8a5d0'][j]
+   });
+  }
+ }
+}
+
+function animate(){
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+
+ particles.forEach(p=>{
+  p.x+=p.vx;
+  p.y+=p.vy;
+  p.vy+=.025;
+  p.life--;
+
+  ctx.globalAlpha=Math.max(0,p.life/90);
+  ctx.fillStyle=p.color;
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,2.5,0,Math.PI*2);
+  ctx.fill();
+ });
+
+ ctx.globalAlpha=1;
+ particles=particles.filter(p=>p.life>0);
+
+ requestAnimationFrame(animate);
+}
+animate();
+
+setInterval(fireworks,5000);
+
+</script>
+
+</body>
+</html>
